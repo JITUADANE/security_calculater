@@ -1,0 +1,111 @@
+/* Default Dark Theme */
+:root {
+    --app-bg: #101827; /* Dark background */
+    --sidebar: rgba(21, 30, 47, 1); /* Dark background for header */
+    --sidebar-main-color: #fff; /* White text for header */
+    --table-border: #1a2131;
+    --table-header: #1a2131;
+    --app-content-main-color: #fff; /* White text for content */
+    --sidebar-link: #fff;
+    --sidebar-active-link: #1d283c;
+    --sidebar-hover-link: #1a2539;
+    --action-color: #2869ff; /* Blue for buttons */
+    --action-color-hover: #6291fd; /* Lighter blue for button hover */
+    --app-content-secondary-color: #1d283c; /* Darker background for form */
+    --filter-reset: #2c394f;
+    --filter-shadow: rgba(16, 24, 39, 0.8) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px; /* Dark shadow */
+  }
+  
+  /* Light Theme */
+  .light {
+    --app-bg: #f4f4f4; /* Light gray background */
+    --sidebar: #fff; /* White background for header */
+    --sidebar-main-color: #333; /* Dark text for header */
+    --table-border: #ddd;
+    --table-header: #eee;
+    --app-content-main-color: #333; /* Dark text for content */
+    --sidebar-link: #333;
+    --sidebar-active-link: #f0f0f0;
+    --sidebar-hover-link: #e0e0e0;
+    --action-color: #102963; /* Blue for buttons */
+    --action-color-hover: #6291fd; /* Lighter blue for button hover */
+    --app-content-secondary-color: #fff; /* White background for form */
+    --filter-reset: #f0f0f0;
+    --filter-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; /* Light shadow */
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: var(--app-bg);
+    color: var(--app-content-main-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    background-color: var(--app-content-secondary-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: var(--filter-shadow);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+  }
+  
+  h1 {
+    color: var(--action-color);
+    margin-bottom: 20px;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    margin-bottom: 5px;
+    color: var(--app-content-main-color);
+    text-align: left;
+    font-weight: bold;
+  }
+  
+  input, select, button {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid var(--table-border);
+    border-radius: 5px;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--app-bg);
+    color: var(--app-content-main-color);
+  }
+  
+  input:focus, select:focus {
+    border-color: var(--action-color);
+    outline: none;
+  }
+  
+  button {
+    background-color: var(--action-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: var(--action-color-hover);
+  }
+  
+  input[type="file"] {
+    padding: 5px;
+    border: none;
+    background-color: var(--app-bg);
+    color: var(--app-content-main-color);
+  }
